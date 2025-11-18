@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistem Informasi SMAN 11 Garut</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    .fade-in { animation: fadeIn 0.8s ease-out forwards; }
+  </style>
+  
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="flex justify-between items-center px-6 md:px-16 py-4 bg-white shadow sticky top-0 z-50">
+    <h1 class="text-2xl font-bold text-red-700">SMAN 11 GARUT</h1>
+    <nav>
+      <ul class="flex gap-5 text-gray-700">
+        <li><a href="#beranda" class="hover:text-red-700">Beranda</a></li>
+        <li><a href="#tentang" class="hover:text-red-700">Tentang</a></li>
+        <li><a href="#fitur" class="hover:text-red-700">Fitur</a></li>
+        <li><a href="#manfaat" class="hover:text-red-700">Manfaat</a></li>
+        <li><a href="#faq" class="hover:text-red-700">FAQ</a></li>
+        <li><a href="login.html" class="bg-red-700 text-white px-4 py-2 rounded-lg hover:bg-red-800">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="beranda" class="flex flex-col md:flex-row items-center justify-between px-6 md:px-16 py-16 bg-gradient-to-br from-white via-red-50 to-red-100 fade-in">
+    <div class="max-w-lg">
+      <h1 class="text-4xl font-extrabold mb-4 text-gray-900">Sistem Informasi Siswa SMAN 11 Garut</h1>
+      <p class="text-gray-600 mb-6">Digitalisasi pendidikan demi transparansi dan efisiensi informasi akademik.</p>
+      <div class="flex gap-4">
+        <a href="login.html" class="bg-red-700 text-white px-6 py-3 rounded-lg hover:bg-red-800 transition">Login Sistem</a>
+        <a href="#fitur" class="border-2 border-red-700 text-red-700 px-6 py-3 rounded-lg hover:bg-red-700 hover:text-white transition">Jelajahi Fitur</a>
+      </div>
+    </div>
+    <img src="assets/image/sman-11-garut.jpg" alt="Gedung Sekolah" class="rounded-xl shadow-lg w-full md:w-1/2 mt-10 md:mt-0">
+  </section>
+
+  <!-- Tentang -->
+  <section id="tentang" class="py-16 px-6 md:px-16 text-center fade-in">
+    <h2 class="text-2xl font-bold text-gray-800 mb-4">Tentang Sistem Ini</h2>
+    <p class="text-gray-600 max-w-2xl mx-auto">
+      Sistem ini memudahkan akses informasi akademik bagi siswa, guru, dan orang tua. 
+      Semua data nilai, absensi, jadwal, dan laporan kini bisa diakses secara online kapan saja dan di mana saja.
+    </p>
+  </section>
+
+  <!-- Fitur -->
+  <section id="fitur" class="py-16 px-6 md:px-16 text-center fade-in">
+    <h2 class="text-2xl font-bold text-gray-800 mb-4">Fitur Utama</h2>
+    <p class="text-gray-600 mb-8">Dirancang sesuai kebutuhan pengguna sekolah.</p>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md">
+        <h3 class="text-red-700 font-semibold text-lg mb-3">👨‍🏫 Guru</h3>
+        <ul class="text-gray-600 text-left list-disc list-inside">
+          <li>Input nilai dan absensi siswa</li>
+          <li>Melihat jadwal mengajar</li>
+          <li>Upload materi dan tugas</li>
+          <li>Rekap laporan akademik</li>
+        </ul>
+      </div>
+      <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md">
+        <h3 class="text-red-700 font-semibold text-lg mb-3">👨‍🎓 Siswa</h3>
+        <ul class="text-gray-600 text-left list-disc list-inside">
+          <li>Lihat nilai, jadwal, absensi</li>
+          <li>Unduh materi & tugas</li>
+          <li>Cek pengumuman sekolah</li>
+          <li>Riwayat prestasi dan raport</li>
+        </ul>
+      </div>
+      <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md">
+        <h3 class="text-red-700 font-semibold text-lg mb-3">👨‍👩‍👧 Orang Tua</h3>
+        <ul class="text-gray-600 text-left list-disc list-inside">
+          <li>Pantau nilai & kehadiran anak</li>
+          <li>Laporan perkembangan akademik</li>
+          <li>Notifikasi kegiatan sekolah</li>
+          <li>Komunikasi dengan wali kelas</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Manfaat -->
+  <section id="manfaat" class="py-16 px-6 md:px-16 fade-in bg-white">
+    <h2 class="text-2xl font-bold text-center text-gray-800 mb-4">Manfaat Sistem</h2>
+    <p class="text-center text-gray-600 max-w-2xl mx-auto mb-10">
+      Sistem Informasi ini memberikan manfaat langsung bagi semua pihak di lingkungan SMAN 11 Garut.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-6 bg-gray-50 border-l-4 border-red-700 rounded-lg shadow-sm hover:shadow-md transition">
+        <h3 class="text-xl font-semibold text-gray-800 mb-2">👨‍🏫 Untuk Guru</h3>
+        <p class="text-gray-600">Meningkatkan efisiensi dalam penginputan nilai dan absensi, serta memudahkan akses laporan akademik.</p>
+      </div>
+      <div class="p-6 bg-gray-50 border-l-4 border-red-700 rounded-lg shadow-sm hover:shadow-md transition">
+        <h3 class="text-xl font-semibold text-gray-800 mb-2">👨‍🎓 Untuk Siswa</h3>
+        <p class="text-gray-600">Memberikan kemudahan memantau nilai, jadwal, dan kehadiran secara mandiri dan real-time.</p>
+      </div>
+      <div class="p-6 bg-gray-50 border-l-4 border-red-700 rounded-lg shadow-sm hover:shadow-md transition">
+        <h3 class="text-xl font-semibold text-gray-800 mb-2">👨‍👩‍👧 Untuk Orang Tua</h3>
+        <p class="text-gray-600">Menjamin transparansi dan memungkinkan orang tua memantau perkembangan anak secara langsung.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-16 px-6 md:px-16 fade-in bg-gray-50">
+    <h2 class="text-2xl font-bold text-center text-gray-800 mb-4">Pertanyaan Umum</h2>
+    <p class="text-center text-gray-600 max-w-2xl mx-auto mb-8">
+      Berikut beberapa pertanyaan yang sering diajukan seputar sistem informasi ini.
+    </p>
+
+    <div class="max-w-2xl mx-auto space-y-4">
+      <div class="p-4 bg-white border-l-4 border-red-700 rounded-lg shadow-sm">
+        <h4 class="font-semibold text-gray-800 mb-1">Bagaimana cara mengakses sistem?</h4>
+        <p class="text-gray-600">Pengguna cukup membuka situs resmi sekolah dan klik tombol <span class="font-semibold">Login</span> untuk masuk ke sistem.</p>
+      </div>
+      <div class="p-4 bg-white border-l-4 border-red-700 rounded-lg shadow-sm">
+        <h4 class="font-semibold text-gray-800 mb-1">Apakah bisa diakses lewat HP?</h4>
+        <p class="text-gray-600">Ya, sistem ini responsif dan bisa diakses dengan baik melalui smartphone maupun laptop.</p>
+      </div>
+      <div class="p-4 bg-white border-l-4 border-red-700 rounded-lg shadow-sm">
+        <h4 class="font-semibold text-gray-800 mb-1">Apakah data pengguna aman?</h4>
+        <p class="text-gray-600">Semua data siswa, guru, dan orang tua disimpan dengan aman menggunakan sistem autentikasi dan enkripsi.</p>
+      </div>
+      <div class="p-4 bg-white border-l-4 border-red-700 rounded-lg shadow-sm">
+        <h4 class="font-semibold text-gray-800 mb-1">Siapa saja yang bisa mengakses?</h4>
+        <p class="text-gray-600">Hanya pengguna resmi sekolah seperti guru, siswa, dan orang tua yang telah terdaftar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="text-center bg-red-700 text-white py-16 fade-in">
+    <h3 class="text-2xl font-bold mb-3">Digitalisasi Pendidikan Dimulai Dari Sini</h3>
+    <p class="mb-6">SMAN 11 Garut berkomitmen untuk inovasi pendidikan berbasis teknologi.</p>
+    <a href="login.html" class="bg-white text-red-700 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">Kunjungi Sistem</a>
+  </section>
+
+     <!-- Footer -->
+  <footer class="bg-[#1f1f1f] text-gray-200 pt-12 pb-6 px-6 md:px-16">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-8">
+
+      <!-- Bagian 1: Logo & Deskripsi -->
+      <div>
+        <h2 class="text-2xl font-bold mb-3">SMAN 11 Garut</h2>
+        <p class="text-red-100 text-sm leading-relaxed">
+          Sistem Informasi Siswa SMAN 11 Garut mendukung digitalisasi pendidikan, 
+          meningkatkan transparansi, serta memudahkan guru, siswa, dan orang tua 
+          dalam mengakses data akademik secara cepat dan akurat.
+        </p>
+      </div>
+
+      <!-- Bagian 2: Navigasi -->
+      <div>
+        <h3 class="text-xl font-semibold mb-3">Navigasi</h3>
+        <ul class="space-y-2 text-red-100">
+          <li><a href="#beranda" class="hover:text-white transition">Beranda</a></li>
+          <li><a href="#tentang" class="hover:text-white transition">Tentang</a></li>
+          <li><a href="#fitur" class="hover:text-white transition">Fitur</a></li>
+          <li><a href="#manfaat" class="hover:text-white transition">Manfaat</a></li>
+          <li><a href="#faq" class="hover:text-white transition">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Bagian 3: Kontak -->
+      <div>
+        <h3 class="text-xl font-semibold mb-3">Kontak</h3>
+        <ul class="space-y-2 text-red-100 text-sm">
+          <li>📍 Jl. Raya Cimaragas No. 11, Garut</li>
+          <li>📞 (0262) 543210</li>
+          <li>✉️ info@sman11garut.sch.id</li>
+          <li>🌐 <a href="https://sman11garut.sch.id" class="text-white hover:text-gray-100 transition">sman11garut.sch.id</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Garis bawah + Copyright -->
+     <div class="border-t border-gray-700 pt-4 text-center text-gray-400 text-sm">
+      <p>&copy; 2025 SMAN 11 GARUT - Sistem Informasi Siswa | Tim IT Sekolah</p>
+    </div>
+  </footer>
+
+
+</body>
+</html>

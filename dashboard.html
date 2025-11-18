@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Pengguna</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        
+        #sidebar {
+            position: fixed;
+            left: 0;
+            top: 0;
+            height: 100vh;
+            width: 260px;
+            background: #ffffff;
+            box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+            transform: translateX(-100%);
+            transition: all 0.3s ease;
+            z-index: 50;
+            overflow-y: auto;
+        }
+
+        #sidebar.active { transform: translateX(0); }
+
+        #overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.45);
+            opacity: 0;
+            pointer-events: none;
+            transition: 0.3s ease;
+            z-index: 40;
+        }
+
+        #overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .card-hover { transform: scale(1.05); transition: 0.3s; }
+        .card-active { background-color: #fee2e2 !important; }
+    </style>
+</head>
+
+<body class="bg-gray-100">
+
+    <div id="overlay"></div>
+
+    <aside id="sidebar" class="p-5">
+        <h2 class="text-xl font-bold mb-4">Menu</h2>
+
+        <!-- MENU ROLE (AUTO JS) -->
+        <ul id="menuList" class="space-y-3 mb-8"></ul>
+
+       
+        <button id="logoutBtn" class="w-full bg-red-600 text-white py-2 rounded-lg hover:bg-red-700">
+            Logout
+        </button>
+    </aside>
+
+    
+    <main class="p-8">
+
+        <div class="flex justify-between items-center mb-8">
+            <button id="toggleSidebar" class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700">☰ Menu</button>
+            <h2 id="welcomeText" class="text-xl font-bold"></h2>
+        </div>
+
+        <!-- KONTEN ROLE  -->
+        <div id="roleContent" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+
+    </main>
+
+    <script src="assets/JS/script.js"></script>
+
+</body>
+</html>

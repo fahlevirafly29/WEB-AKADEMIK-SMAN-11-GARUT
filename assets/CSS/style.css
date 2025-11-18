@@ -1,0 +1,87 @@
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+nav ul li a:hover {
+    color: #b91c1c; 
+}
+
+nav ul li a:active {
+    transform: scale(0.95);
+}
+
+.hero-btn:hover {
+    background-color: #a30000;
+    color: white;
+}
+
+a[href^="#"] {
+    transition: 0.3s ease;
+}
+
+a[href="login.html"] {
+    font-weight: bold;
+}
+
+#fitur .grid article:nth-child(1) {
+    border-left: 5px solid #b91c1c;
+}
+
+#fitur .grid article:nth-child(2) {
+    border-left: 5px solid #2563eb;
+}
+
+#fitur .grid article:nth-child(3) {
+    border-left: 5px solid #16a34a;
+}
+
+#faq .p-4:nth-child(2n) {
+    background-color: #fafafa;
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 600px) {
+
+    header nav ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #beranda {
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    #fitur .grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* ---------- TABLET ---------- */
+@media (min-width: 600px) and (max-width: 992px) {
+
+    header nav ul {
+        gap: 20px;
+    }
+
+    #beranda {
+        padding: 80px 40px;
+    }
+
+    #fitur .grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+/* ---------- DESKTOP ---------- */
+@media (min-width: 992px) {
+
+    #beranda {
+        padding: 120px 100px;
+    }
+
+    #fitur .grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+    }
+}
